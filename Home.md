@@ -1,4 +1,4 @@
-# Shoo``nya #
+# Shoonya #
 [Shoonya](http://shoonya.ai4bharat.org/) is an open source platform to annotate and label data at scale, built with a vision to enhance digital presence of under-represented languages in India. 
 
 Shoonya offers support for multiple data types (Ex : parallel datasets, OCR, ASR, TTS etc) and labeling tasks (Ex : parallel datasets, OCR, ASR, TTS etc).
