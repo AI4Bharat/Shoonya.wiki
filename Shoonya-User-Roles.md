@@ -23,14 +23,19 @@ Works on Annotation of tasks assigned by the workspace manager.
 | ------- | :--------: | :------: | :---------------: | :----------------: | :---: |
 |Access Annotation Workflow | ✅ | ✅ | ✅ | ✅ | ✅ |
 |View Project Data          | ✅ | ✅ | ✅ | ✅ | ✅ |
+|View Self Progress         | ✅ | ✅ | ✅ | ✅ | ✅ |
 |Access Review Workflow     |    | ✅ | ✅ | ✅ | ✅ |
 |Import Data                |    |   | ✅ | ✅ | ✅ |
 |Export Data                |    |   | ✅ | ✅ | ✅ |
 |Assign Tasks               |    |   | ✅ | ✅ | ✅ |
+|Creation of New Project    |    |   | ✅ | ✅ | ✅ |
 |View Project Reports       |    |   | ✅ | ✅ | ✅ |
+|Check all annotators/reviewers progress  |    |   | ✅ | ✅ | ✅ |
+|Creation of New Workspace  |    |   |    | ✅ | ✅ |
 |Change User Roles          |    |   |    | ✅ | ✅ |
 |Inviting People to Org     |    |   |    | ✅ | ✅ |
 |Activate/Deactivate Accounts |    |   |    |   | ✅ |
+|Backend Admin Panel        |    |   |    |   | ✅ |
 
 
 
