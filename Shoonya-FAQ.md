@@ -15,7 +15,10 @@ _The National Language Translation Mission (NLTM) was launched to enable online 
 
 **4. Where is Shoonya fitting in the overall picture?**
 <br>
-<img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/shoonya-layer.png"  width="600" height="400">
+<p align="center">
+  <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/shoonya-layer.png"  width="600" height="400">
+</p>
+
 ***
 
 **5. What are the current supported project types in Shoonya?**
