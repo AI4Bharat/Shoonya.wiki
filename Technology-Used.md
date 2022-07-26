@@ -19,8 +19,10 @@ Apart from the basic CRUD (Create, Read, Update and Delete) operations, the foll
 * A project API for archiving and publishing a project 
 * A project API for exporting a project 
 * A project API for pulling new items to a project 
+* A project API for downloading a project  
 * A project API for generating analytics
-* A create project API that automatically creates annotation tasks for a project during project creation itself 
+* A create project API that automatically creates annotation tasks for a project during project creation itself
+* A project API for generating review tasks 
 * A task API for assigning users to a task 
 * Users API for invite generation for inviting new users to Shoonya
 * Users APIs for creating, refreshing, and verifying JWTs (JSON Web Tokens) 
