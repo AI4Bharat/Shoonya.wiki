@@ -14,6 +14,7 @@ The project management module uses a project registry to explicitly specify the 
 * Project Type - Monolingual Translation, Translation Editing, OCR Annotation, etc. 
 * Project Mode - Data Annotation or Data Collection 
 * Label Studio template to be used for UI
+* Enable Task Reviews - Enabling annotations done by annotators to be reviewed by reviewers 
 * Input Dataset 
   * Class - Source of the input data like Sentence Text or Translation Pair
   * Fields - The fields to be used as input like the language and the text to be annotated 
@@ -27,5 +28,6 @@ Once the annotation tasks of a project are completed, the annotation outputs of 
 At the backend, the project management module supports the above-mentioned flow along with allowing the basic CRUD operations to be performed on its Django model. It also has analytics feature which can generate reports for the performance of its users for any selected date range.   
 ### Shoonya Task Management 
 A project has a set of annotation tasks belonging to it. The task and annotation models work together to store the data to be annotated, the annotation result, along with whom it is annotated by, reviewed by, metadata, and the task status. 
-The task status is initially ‘Unlabeled’. Upon submission of annotation by the annotator, it changes to ‘Accepted’. If the task is not annotated and instead skipped, its status changes to ‘Skipped’. If a task annotation is not fully complete and the user wants to do it later, it can be saved under 'Draft' status.  
+The task status is initially ‘Unlabeled’. Upon submission of annotation by the annotator, it changes to ‘Accepted’ if the project does not have task reviews enabled. Otherwise, it moves to 'Labeled' status. If the task is not annotated and instead skipped, its status changes to ‘Skipped’. If a task annotation is not fully complete and the user wants to do it later, it can be saved under 'Draft' status. The user can also utilize the 'Annotation Notes' to save any notes on the task. 
+When a reviewer starts reviewing the annotated tasks, the task is moved to either 'Accepted' status, in which case the reviewer accepts the annotator's annotation as it is, or it is moved to 'Accepted with changes' status, in which case the reviewer makes some changes to the annotator's annotation and then accepts it or it is moved to 'Rejected' when the reviewer rejects an annotation. The reviewer can add some 'Review Notes' to the task and send the the rejected task back to the annotator. The annotator annotates the task again or can communicate with the reviewer through the 'Annotation Notes' feature. 
 At the backend, the task management module supports the above-mentioned flow through basic CRUD operations to be performed on its Django model.
