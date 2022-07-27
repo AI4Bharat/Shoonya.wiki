@@ -66,6 +66,13 @@ Naturally, data collection/curation becomes the core of building state-of-the-ar
   <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/shoonya-features.png"  width="800" height="350">
 </p>
 
+## Supported Project Types
+#### `Contextual Sentence Verification`
+In this annotation project type, an input sentence along with the context reference is provided. The task would be to check the quality of the input sentence and rate it based on the available options.
+
+#### `Contextual Translation Editing`
+In this annotation project type, an input sentence along with the context reference and machine translated output are provided. The task would be to make required changes to the MT and make it accurate.
+
 ## Overview and Demo Video
 [![Shoonya Overview & Demo](https://img.youtube.com/vi/xQM0IxR6duw/0.jpg)](https://www.youtube.com/watch?v=xQM0IxR6duw)
 
