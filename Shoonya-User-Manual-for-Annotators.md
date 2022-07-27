@@ -18,7 +18,7 @@ Clicking on any project card in the project dashboard page, displays the project
 It shows the project title, description and the number of unassigned tasks. 
 The 'Annotation Tasks' tab displays the list of annotation tasks that have been assigned to the annotator. Initially, it will not display any tasks. 
 
-The annotator has to click on 'Pull New Batch' to pull a set of tasks. 
+The annotator has to click on 'Pull New Batch' to pull a set of tasks. The annotator can use 'Deallocate Tasks' button to unassign all unlabeled tasks assigned to him. 
 
 The annotator can then start annotating either using 'Start Labelling Now' button to continuously annotate tasks or click on 'Annotate' button to annotate one task at a time. 
 
