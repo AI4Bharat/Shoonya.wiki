@@ -1,5 +1,3 @@
-Env Details
-
 ### User Details
 - All demo accounts can be accessed on [demo.shoonya.ai4bharat.org](demo.shoonya.ai4bharat.org).
 - As shoonya is supported in all 22 official languages listed below, you can pick up the language of your choice to try out shoonya.
