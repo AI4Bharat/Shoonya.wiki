@@ -9,4 +9,4 @@
 > - hindi_annotator_2@shoonya.org
 > - hindi_annotator_3@shoonya.org
 
-- Password : `ai4bharat `(For all accounts)
+- Password : `ai4bharat` (For all accounts)
