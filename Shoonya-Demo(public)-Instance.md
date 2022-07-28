@@ -1,5 +1,5 @@
 ### User Details
-- All demo accounts can be accessed on [demo.shoonya.ai4bharat.org](demo.shoonya.ai4bharat.org).
+- All demo accounts can be accessed on [demo.shoonya.ai4bharat.org](dev.shoonya.ai4bharat.org).
 - As shoonya is supported in all 22 official languages listed below, you can pick up the language of your choice to try out shoonya.
 > Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Marathi, Manipuri, Nepali, Odia, Punjabi, Santali, Sanskrit, Sindhi, Tamil, Telugu, Urdu
 - You can check out two User-roles on the demo instance: `Annotator`, `Manager`
