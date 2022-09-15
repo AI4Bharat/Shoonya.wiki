@@ -22,3 +22,9 @@ This project type is used for rating a given translation of a sentence from one 
 See table-1 here for example: https://aclanthology.org/S16-1081.pdf
 <p align="center">
   <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/semantic-textual-similarity.png"  width="800" height="500">
+
+<br>
+
+## `Conversation Translation`
+This project type provides a common template for annotators to translate a whole conversation in a single task. Each conversation can have multiple speakers, each speaker having multiple messages.
+<p align="center">
