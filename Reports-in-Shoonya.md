@@ -14,7 +14,7 @@ Reviewer       |  Organization, Workspace, Project      |
 ### `Annotator Report`
 
 Field                   | Field Definition                       |
-:---------------------- | -------------------------------------: |
+:---------------------- | :------------------------------------- |
 `Annotator`             | Username of the annotator |  
 `Email`                 | Email of the annotator |  
 `Assigned`              | Number of tasks assigned to the annotator |  
@@ -31,7 +31,7 @@ Field                   | Field Definition                       |
 
 ### `Reviewer Report`
 Field                   | Field Definition                       |
-:---------------------- | -------------------------------------: |
+:---------------------- | :------------------------------------- |
 `Reviewer Name`         | Username of the reviewer |
 `Assigned`              | Number of tasks assigned to the reviewer |
 `Accepted`              | Number of tasks accepted by the reviewer |
