@@ -1,15 +1,12 @@
-# Reports in Shoonya
-
-
-## Hierarchical Reports 
+# Hierarchical Reports 
 
 This section covers the various reports available in Shoonya at various levels.
 As of now, the available reports are : 
 
 Report Type    | Supported Levels                       |
-:------------- | -------------------------------------: |
-Annotator      |  Organization, Workspace, Project      |
-Reviewer       |  Organization, Workspace, Project      |
+:------------: | :------------------------------------: |
+Annotator      |  `Organization` `Workspace` `Project`  |
+Reviewer       |  `Organization` `Workspace` `Project`  |
 
 ### `Annotator Report`
 
@@ -45,7 +42,7 @@ Field                   | Field Definition                       |
 ***
 
 
-## Analytic Reports
+# Analytic Reports
 These are the reports expressed as Charts. 
 <br>
 
