@@ -15,29 +15,29 @@ Reviewer       |  Organization, Workspace, Project      |
 
 Field                   | Field Definition                       |
 :---------------------- | -------------------------------------: |
-`Annotator`             |  |  
-`Email`                 |  |  
-`Assigned`              |  |  
-`Accepted`              |  |  
-`Accepted With Changes` |  |  
-`Labeled`               |  |  
-`To Be Revised`         |  |  
-`Unlabeled`             |  |  
-`Skipped`               |  |  
-`Draft`                 |  |  
-`Avg Annotation Time (sec)` |  |  
+`Annotator`             | Username of the annotator |  
+`Email`                 | Email of the annotator |  
+`Assigned`              | Number of tasks assigned to the annotator |  
+`Accepted`              | Number of annotator's tasks under 'Accepted' status |  
+`Accepted With Changes` | Number of annotator's tasks under 'Accepted With Changes' status |  
+`Labeled`               | Number of annotator's tasks under 'Labeled' status |  
+`To Be Revised`         | Number of annotator's tasks under 'To Be Revised' status |  
+`Unlabeled`             | Number of annotator's tasks under 'Unlabeled' status |  
+`Skipped`               | Number of annotator's tasks under 'Skipped' status |  
+`Draft`                 | Number of annotator's tasks under 'Draft' status |  
+`Avg Annotation Time (sec)` | The average time (in seconds) taken by the annotator to complete a single annotation |  
 <img width="1176" alt="image" src="https://user-images.githubusercontent.com/1707796/195051725-e8c43a63-c925-4204-b7b9-4ca9f7f47085.png">
 
 
 ### `Reviewer Report`
 Field                   | Field Definition                       |
 :---------------------- | -------------------------------------: |
-`Reviewer Name`         |  |
-`Assigned`              |  |
-`Accepted`              |  |
-`Accepted With Changes` |  |
-`Labeled`               |  |
-`To Be Revised`         |  |
+`Reviewer Name`         | Username of the reviewer |
+`Assigned`              | Number of tasks assigned to the reviewer |
+`Accepted`              | Number of tasks accepted by the reviewer |
+`Accepted With Changes` | Number of tasks which has been accepted by the reviewer after making changes to the annotator's annotation |
+`Labeled`               | Number of unreviewed tasks |
+`To Be Revised`         | Number of tasks the reviewer has placed under 'To Be Revised' |
 
 <img width="1027" alt="image" src="https://user-images.githubusercontent.com/1707796/195051583-386ee6f4-b3c7-4242-9bc6-2526299df128.png">
 
