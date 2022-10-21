@@ -36,6 +36,8 @@ View [`this video`](https://www.youtube.com/watch?v=sSVk-FZ-WPc) to understand i
 
 <br>
 
-## `Conversation Translation`
+## `Conversation Translation Editing`
 This project type provides a common template for annotators to translate a whole conversation in a single task. Each conversation can have multiple speakers, each speaker having multiple messages.
-<p align="center">
+<br>
+<br>
+View [`this video`](https://www.youtube.com/watch?v=grRn2MsMC-o) to understand in detail.
