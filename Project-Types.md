@@ -24,9 +24,8 @@ View [`this video`](https://www.youtube.com/watch?v=irXaTID7mEE) to understand i
 
 <br>
 
-## `Semantic Textual Similarity`
-This project type is used for rating a given translation of a sentence from one language to another language. The annotators will have to rate the given translation-pairs on a 6-point scale (integer scores from 0-5).
-See table-1 here for example: https://aclanthology.org/S16-1081.pdf
+## `Semantic Textual Similarity Scale5`
+This project type is used for rating a given translation of a sentence from one language to another language. The annotators will have to rate the given translation-pairs on a 5-point scale (integer scores from 0-4).
 <br>
 <br>
 View [`this video`](https://www.youtube.com/watch?v=sSVk-FZ-WPc) to understand in detail.
