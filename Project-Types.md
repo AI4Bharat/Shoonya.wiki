@@ -31,7 +31,7 @@ This project type is used for rating a given translation of a sentence from one 
 View [`this video`](https://www.youtube.com/watch?v=sSVk-FZ-WPc) to understand in detail.
 
 <p align="center">
-  <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/semantic-textual-similarity.png"  width="800" height="500">
+  <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/semantic-textual-similarity.PNG"  width="800" height="500">
 
 <br>
 
