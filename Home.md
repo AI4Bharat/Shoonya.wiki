@@ -1,6 +1,6 @@
 ***
 <p align="center">
-  <a href="https://shoonya.ai4bharat.org"><img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/logos/shoonya-logo.png" alt="Shoonya" width="500" height="90"></a>
+  <a href="https://shoonya.ai4bharat.org"><img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/logos/shoonya-logo.png" alt="Shoonya" width="550" height="110"></a>
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ _Shoonya, referring to zero, represents the start. It is also represents univers
 
 ## Challenges faced by Annotators
 <p align="center">
-  <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/annotator-challenges.png"  width="800" height="400">
+  <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/annotator-challenges.png"  width="800" height="420">
 </p>
 
 ## Why Shoonya?
@@ -60,26 +60,26 @@ Naturally, data collection/curation becomes the core of building state-of-the-ar
 * Support all possible data types and labeling tasks
 * Build a reliable & scalable platform beneath Shoonya
 * Keep the UI simple and intuitive
-* Provide aggregated view of the progress via Reports & Visualizations
 
 ## Features of Shoonya
 <p align="center">
   <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/shoonya-features.png"  width="800" height="350">
 </p>
 
-<br>
-
-## Supported Project Types
-Please refer to [this link](https://github.com/AI4Bharat/Shoonya/wiki/Project-Types) for the supported Project Types.
-<br>
-<br>
-
-
-## Available Reports
-Please refer to [this link](https://github.com/AI4Bharat/Shoonya/wiki/Reports-in-Shoonya) for the available reports.
-<br>
-<br>
-
 ## Overview and Demo Video
-[![Shoonya Overview & Demo](https://img.youtube.com/vi/xQM0IxR6duw/0.jpg)](https://www.youtube.com/watch?v=xQM0IxR6duw)
+[![Shoonya Overview & Demo](https://img.youtube.com/vi/N4PBSB2fQto/0.jpg)](https://www.youtube.com/watch?v=N4PBSB2fQto)
 
+## Cloning this master repo
+
+```
+git clone --recurse-submodules https://github.com/AI4Bharat/Shoonya
+```
+
+## Communication Forum
+Any information/help/discussion required, can be taken up using the following link :
+https://github.com/AI4Bharat/Shoonya/discussions
+
+
+## Code of Conduct
+This project adheres to the Contributor Covenant [code of conduct](CODE_OF_CONDUCT.md).
+By participating, you are expected to uphold this code. Please report unacceptable behavior to opensource@ai4bharat.org.
