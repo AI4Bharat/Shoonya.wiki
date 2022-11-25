@@ -34,3 +34,4 @@ When a single sentence in a particular language is to be translated into another
     Sample Machine Translated Conversation: <br>
 [{"sentences": ["మనం చిత్తోర్గఢ్ కోటను సందర్శించాలని యోచిస్తున్నామా?", "దీని లోపల చాలా రాజభవనాలు, దేవాలయాలు ఉన్నాయని నేను విన్నాను."], "speaker_id": 0}, {"sentences": ["అవును, అది చేస్తుంది.", "ఇక్కడ కొన్ని అందమైన సరస్సులు కూడా ఉన్నాయి."], "speaker_id": 1}, {"sentences": ["ఇది కూడా యునెస్కో ప్రపంచ వారసత్వ సంపద అని నేను నమ్ముతున్నాను."], "speaker_id": 0}]
 
+Sample Conversation Dataset in CSV format can be found [here]( https://github.com/AI4Bharat/Shoonya/blob/master/docs/data-format/Shoonya%20Conversation%20Dataset.csv ).
