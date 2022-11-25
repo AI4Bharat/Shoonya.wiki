@@ -30,7 +30,7 @@ When a single sentence in a particular language is to be translated into another
     Sample Conversation Details JSON: <br>
 [{"sentences": ["Are we planning to visit Chittorgarh Fort?", "I have heard that it has lots of palaces and temples inside it."], "speaker_id": 0}, {"sentences": ["Yes, it does.", "It also has some beautiful lakes"], "speaker_id": 1}, {"sentences": ["I believe this is also a UNESCO World Heritage Site"], "speaker_id": 0}]
 
-11. Machine_translated_conversation (JSON) - Machine translation of the source conversation
+11. Machine_translated_conversation (JSON) - Machine translation of the source conversation<br>
     Sample Machine Translated Conversation: <br>
 [{"sentences": ["మనం చిత్తోర్గఢ్ కోటను సందర్శించాలని యోచిస్తున్నామా?", "దీని లోపల చాలా రాజభవనాలు, దేవాలయాలు ఉన్నాయని నేను విన్నాను."], "speaker_id": 0}, {"sentences": ["అవును, అది చేస్తుంది.", "ఇక్కడ కొన్ని అందమైన సరస్సులు కూడా ఉన్నాయి."], "speaker_id": 1}, {"sentences": ["ఇది కూడా యునెస్కో ప్రపంచ వారసత్వ సంపద అని నేను నమ్ముతున్నాను."], "speaker_id": 0}]
 
