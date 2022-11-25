@@ -5,7 +5,7 @@ Block Texts, Conversations, OCR Documents, Sentence Texts, Speech Conversations 
 ## `Conversations`
 Conversation dataset is used for translating text conversation data between two or more people from one language to another. The list of fields and the data type and description of the fields are as follows: 
  
-1. Parent Data (JSON) - The parent data item id of this record. 
+1. Parent Data (Integer) - The parent data item id of this record. 
 When a single sentence in a particular language is to be translated into another language, the source data item id is used as a 'Parent Data' and a separate child conversation data item is created for each language for which the source data item is to be translated into. 
 
 2. Instance id (integer) - The dataset instance id to which this particular record belongs to. 
