@@ -40,3 +40,8 @@ This project type provides a common template for annotators to translate a whole
 <br>
 <br>
 View [`this video`](https://www.youtube.com/watch?v=grRn2MsMC-o) to understand in detail.
+
+## `Single Speaker Audio Transcription Editing`
+This project type is used for typing transcript for a given audio file which has a single speaker. The audio file can be in any language. Each audio file will be a single task. The annotator has to select the regions in the audio file which has speech and then enter the transcripts for those particular regions. A single audio file can have multiple regions. 
+<br>
+<br>
