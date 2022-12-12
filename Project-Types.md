@@ -41,7 +41,20 @@ This project type provides a common template for annotators to translate a whole
 <br>
 View [`this video`](https://www.youtube.com/watch?v=grRn2MsMC-o) to understand in detail.
 
+<p align="center">
+  <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/converation-translation-editing.png"  width="800" height="500">
+
+<br>
+
+
 ## `Single Speaker Audio Transcription Editing`
 This project type is used for typing transcript for a given audio file which has a single speaker. The audio file can be in any language. Each audio file will be a single task. The annotator has to select the regions in the audio file which has speech and then enter the transcripts for those particular regions. A single audio file can have multiple regions. 
 <br>
 <br>
+View [`this video`](https://www.youtube.com/watch?v=kkZmURGobeU) to understand in detail.
+
+<p align="center">
+  <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/single-speaker-audio-transcription.png"  width="800" height="500">
+
+<br>
+
