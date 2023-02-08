@@ -116,8 +116,9 @@ A reviewer can pull in a batch of tasks in sets of 5, 10 or 15. At any given poi
 
 ## Deallocating Tasks of a Reviewer 
 
-A reviewer can choose to deallocate the unreviewed tasks assigned to him by using the ‘Deallocate Tasks’ feature. Any task already reviewed by the reviewer will continue to belong to the reviewer. 
+A reviewer can choose to deallocate the unreviewed, skipped and draft tasks assigned to him by using the ‘Deallocate Tasks’ feature. Any task already reviewed by the reviewer will continue to belong to the reviewer. 
 
+## Review Workflow
 Annotation Output Versions involving Review
 With the review enabled project, Shoonya retains two versions of annotations:
 Final version by annotator
