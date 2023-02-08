@@ -20,10 +20,12 @@ The main type of errors we are trying to correct are:
 If there are no errors in the ‘output text’ please mark it as ‘Accepted’.
 <br>
 
-If there are significant errors in structure, grammar or word-choice, please add remarks and suggestions and mark the task as ‘Rejected’.
+If there are significant errors in structure, grammar or word-choice, please add remarks and suggestions and mark the task as ‘To Be Revised’.
 <br>
 
-If the errors are minor (e.g. unintentional spelling mistakes, grammatical agreement, adding a missed word, etc.) the reviewer can edit and then mark the task as ‘Accepted’. Do try and avoid using this feature until the feature of the annotators being able to view the changed version is added.
+If the errors are minor (e.g. unintentional spelling mistakes, grammatical agreement, adding a missed word, etc.) the reviewer can edit and then mark the task as ‘Accepted with Minor Changes’. 
+
+If the errors are major, the reviewer can edit and then mark the task as ‘Accepted with Major Changes’. 
 <br>
 
 Try to maintain consistency in the translated sentences. Please ensure you follow the guidelines your team has discussed and written down. 
@@ -35,7 +37,7 @@ Please check the accuracy of translated/transliterated versions of the words eve
 Please keep track of similar errors to avoid them in the next rounds of translation. You could put them under “common errors” in your language team’s guidelines. 
 <br>
 
-Add remarks to ‘Rejected’ and ‘Accepted with changes’ sentences so that your team members can improve the quality of translation editing and save time in coming projects.
+Add remarks to ‘To Be Revised’ and ‘Accepted with changes’ sentences so that your team members can improve the quality of translation editing and save time in coming projects.
  
 
 ## `Introduction of new status`
@@ -44,14 +46,19 @@ _**Annotation**_
 * `Skipped` - When a task is not annotated and instead skipped, its status changes to ‘Skipped’. 
 * `Draft` - When a task requires some discussion later and Annotator wants to come back to a task later, such tasks can be marked as “Draft”
 * `Labeled` - Upon submission of annotation by the annotator, it changes to ‘Labeled’
+* `To Be Revised` - When a reviewer sends a task back to the annotator for correction, its status is marked as 'To Be Revised'. When the annotator submits a 'To Be Revised' task, its status changes to 'Labeled'. 
 
 _**Review**_ 
+* `Unreviewed` - Initially a labeled task which is yet to be reviewed by the reviewer is present under 'Unreviewed' status
 * `Accepted` - If the reviewer of a ‘labeled’ task is good with the output, the task can be moved to ‘Accepted’
-* `Accepted with Changes` - If the reviewer makes minor changes to the ‘labeled’ task and accepts, the task moves to ‘Accepted with Changes’ phase.
-* `Revise` - If the reviewer is not satisfied with the output of a ‘labeled’ task, it can be ‘rejected’ and this task goes back to the annotation workflow.
+* `Accepted with Minor Changes` - If the reviewer makes minor changes to the ‘labeled’ task and accepts, the task moves to ‘Accepted with Minor Changes’ status.
+* `Accepted with Major Changes` - If the reviewer makes major changes to the ‘labeled’ task and accepts, the task moves to ‘Accepted with Major Changes’ status.
+* `To Be Revised` - If the reviewer is not satisfied with the output of a ‘labeled’ task, it can be ‘rejected’ and this task goes back to the annotation workflow.
+* `Skipped` - A reviewer can skip a task and mark it as 'Skipped' 
+* `Draft` - A reviewer can save a task under 'Draft' status and edit and submit it later. 
 
 ## `Introduction of new roles`
-To cleanly handle the review workflow changes, the existing  ‘Language Expert’ role would be split to ‘Annotator’ & ‘Reviewer’ role. The sections below specify the scope of each of these roles. An additional role for ‘Admin’ is also created to aid the future development efforts.
+To cleanly handle the review workflow changes, the existing ‘Language Expert’ role would be split to ‘Annotator’ & ‘Reviewer’ role. The sections below specify the scope of each of these roles. An additional role for ‘Admin’ is also created to aid the future development efforts.
 
 **`Admin`**
 Highest in the hierarchy, an Admin can access all the features of the site.
@@ -71,11 +78,11 @@ Works on Annotation of tasks assigned by the workspace manager.
 
 
 ## `Enabling Review for a project`
-The review feature will be kept optional for all projects. It can either be set during project creation or later enabled/disbaled after project creation using the project settings page. 
+The review feature will be kept optional for all projects. It can either be set during project creation or later enabled/disabled after project creation using the project settings page. 
 
 Review workflow can be enabled by accounts having Workspace Manager role or higher. 
 
-The review can be enabled for any project by the following steps :
+The review can be enabled for any project by the following steps:
 * Click on the Projects tab.
 * Select a specific project card
 * Click on Project Settings and navigate to the Advance sub tab.
@@ -112,27 +119,27 @@ A reviewer can pull in a batch of tasks in sets of 5, 10 or 15. At any given poi
 A reviewer can choose to deallocate the unreviewed tasks assigned to him by using the ‘Deallocate Tasks’ feature. Any task already reviewed by the reviewer will continue to belong to the reviewer. 
 
 Annotation Output Versions involving Review
-With the review enabled project, Shoonya retains two versions of annotations :
+With the review enabled project, Shoonya retains two versions of annotations:
 Final version by annotator
 Final version by reviewer
 
 
-A reviewer can either accept an annotation as it is, in which case, the task status will be moved to ‘Accepted’. A reviewer can make changes to an annotator’s annotation and then submit it, in which case the task status will be moved to ‘Accepted with Changes’. 
+A reviewer can either accept an annotation as it is, in which case, the task status will be moved to ‘Accepted’. A reviewer can make changes to an annotator’s annotation and then submit it assigning it a ‘Accepted with Minor Changes’ or 'Accepted with Major Changes' status, as required. 
 
 In the case of tasks with multiple annotations (there can be projects which can have more than one annotator annotating the same task), the reviewer can choose the correct annotation and approve it. The task becomes ‘Accepted’. 
 
-A reviewer can reject an annotation, in which case the task will be marked as ‘Rejected’ and sent back to the reviewer who did the annotation. In the future, some notification mechanism will be implemented to inform an annotator that a task has been rejected by the reviewer. 
+A reviewer can reject an annotation, in which case the task will be marked as ‘To Be Revised’ and sent back to the reviewer who did the annotation. In the future, some notification mechanism will be implemented to inform an annotator that a task has been sent for revision by the reviewer. 
 
 For every task, all annotations done by its annotators (there can be projects which can have more than one annotator annotating the same task) and the annotation of a reviewer are stored. Each annotator or reviewer will have only one version of annotation stored which will be constantly updated with each change made by a user. 
 
-A reviewer can add ‘Notes’ to any task using the ‘Review Notes’ feature. For ‘Rejected’ tasks, an annotator can see reviewer’s notes. An annotator can also add notes to a task using ‘Annotator Notes’ which can be seen by the reviewer. 
+A reviewer can add ‘Notes’ to any task using the ‘Review Notes’ feature. For ‘To Be Revised’ tasks, an annotator can see reviewer’s notes. An annotator can also add notes to a task using ‘Annotator Notes’ which can be seen by the reviewer. 
 
-For ‘Rejected’ tasks, the annotator corrects the annotation and resubmits it. The task status changes to ‘Labeled’. The task comes back to the same reviewer, who can then review it. 
+For ‘To Be Revised’ tasks, the annotator corrects the annotation and resubmits it. The task status changes to ‘Labeled’. The task comes back to the same reviewer, who can then review it. 
 
 
-A task can go through multiple review cycles before finally transitioning to ‘Accepted’ or ‘Accepted With Changes’ state. 
+A task can go through multiple review cycles before finally transitioning to ‘Accepted’ or ‘Accepted With Minor/Major Changes’ state. 
 Exporting Reviewed Tasks to Dataset
 
-All reviewed tasks under ‘Accepted’ or ‘Accepted with Changes’ are considered as ones having final correct annotation and only those are exported to dataset when ‘Export to Dataset’ feature in a project is used. 
+All reviewed tasks under ‘Accepted’ or ‘Accepted with Major/Minor Changes’ are considered as ones having final correct annotation and only those are exported to dataset when ‘Export to Dataset’ feature in a project is used. 
 
 
