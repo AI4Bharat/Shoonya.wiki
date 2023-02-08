@@ -23,7 +23,10 @@ _The National Language Translation Mission (NLTM) was launched to enable online 
 
 **5. What are the current supported project types in Shoonya?**
 <br>
-_Currently the following project types are supported :_
+_Currently the following project types are supported:_
 * Sentence Verification
-* Translation
+* Sentence Translation
+* Semantic Translation Rating 
+* Conversation Translation 
+* Speech Transcription 
 ***
