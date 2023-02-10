@@ -20,7 +20,7 @@ For all the sentences for which the user gives a 'Clean' status, the annotator w
 <br>
 
 <p align="center">
-  <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/contextual-translation-verification.png"  width="800" height="500">
+  <img src=""  width="800" height="500">
 </p>
 
 ## `Contextual Translation Editing`
