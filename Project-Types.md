@@ -18,6 +18,7 @@ This project type is used for verifying if a given sentence is clean, grammatica
 For all the sentences for which the user gives a 'Clean' status, the annotator will be shown a list of domains and the annotator has to select the domain to which this sentence belongs to. The cleaned sentence can be used for further annotation projects.  
 <br>
 <br>
+View [`this video`](https://www.youtube.com/watch?v=578WX7EL8bU) to understand in detail.
 
 <p align="center">
   <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/Sentence%20Verification%20%26%20Domain%20Classification.png"  width="800" height="500">
