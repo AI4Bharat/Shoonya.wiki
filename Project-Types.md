@@ -12,6 +12,16 @@ View [`this video`](https://www.youtube.com/watch?v=tO9RqahQ-vg) to understand i
   <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/contextual-translation-verification.png"  width="800" height="500">
 </p>
 
+## `Contextual Sentence Verification and Domain Classification` 
+This project type is used for verifying if a given sentence is clean, grammatically correct and doesn't have any errors. The context from which this sentence has been taken will also be shown. The annotator will be given the option to make edits to the given sentence as well. They can correct the sentence and then update the quality status accordingly. The various quality statuses that can be assigned to a sentence are: Clean, Profane, Difficult vocabulary, Ambiguous sentence, Context incomplete, Corrupt.
+
+For all the sentences for which the user gives a 'Clean' status, the annotator will be shown a list of domains and the annotator has to select the domain to which this sentence belongs to. The cleaned sentence can be used for further annotation projects.  
+<br>
+<br>
+
+<p align="center">
+  <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya/images/contextual-translation-verification.png"  width="800" height="500">
+</p>
 
 ## `Contextual Translation Editing`
 This project type is used for translating a given sentence in a language to another language. The context from which this sentence has been taken will also be shown in the source language. The machine translation will also be shown. The annotator can either make edits to the given machine translation to correct it or add a new translation altogether. 
