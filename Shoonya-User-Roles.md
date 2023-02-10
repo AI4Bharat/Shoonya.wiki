@@ -2,7 +2,7 @@
 
 Shoonya supports various user-types to help teams with hassle-free management of data-labeling projects.
 
-hierarchical numbering has to be introduced as follows:  
+Hierarchical numbering has to be introduced as follows:  
 
 1. ANNOTATOR
 1. REVIEWER
