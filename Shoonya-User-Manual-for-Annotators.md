@@ -18,15 +18,15 @@ The 'Annotation Tasks' tab displays the list of annotation tasks that have been 
 
 The annotator has to click on 'Pull New Batch' to pull a set of tasks. 
 
-* The annotator can use `Deallocate Tasks` button to unassign all unlabeled tasks assigned to him. 
+* The annotator can use `Deallocate Tasks` button to unassign all unlabeled, skipped and draft tasks assigned to him. 
 * The annotator can then start annotating either using 'Start Labelling Now' button to continuously annotate tasks or click on 'Annotate' button to annotate one task at a time. 
-* The annotator can filter the tasks based on its status - _Accepted, Skipped, Draft and Unlabeled_. 
+* The annotator can filter the tasks based on its status - _Accepted, Skipped, Draft, To Be Revised and Unlabeled_. 
 * The annotator can also search for a particular task id or filter for tasks having any specific keywords. 
 * The annotator can access their own performance statistics for a selected date range using the `Reports` tab in the project page. 
 
 
 ## `Task Annotation Page`
-Irrespective of what the project type is, an annotator can use the 'Submit' button to submit the annotation for a task. Only a task which has been submitted will have its annotation saved. 'Skip' button can be used to skip annotating a task. Notes can also be added for a task and a task can be marked as 'Draft'. An annotator also has the option of re-editing resubmitting a task using 'Update' button. The 'Next' button takes the annotator to the next task. 
+Irrespective of what the project type is, an annotator can use the 'Update' button to submit the annotation for a task. Only a task which has been submitted will have its annotation saved. 'Skip' button can be used to skip annotating a task. Notes can also be added for a task and a task can be marked as 'Draft'. An annotator also has the option of re-editing resubmitting a task using 'Update' button. The 'Next' button takes the annotator to the next task. 
 
 
  
