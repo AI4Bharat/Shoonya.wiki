@@ -26,7 +26,8 @@ Field                   | Field Definition                       |
 `Word Count`            | Number of words translated by the annotator (Only for Translation Projects) |
 `Total Audio Duration` | Total Duration of the audio files of all labeled tasks (Only for Audio Projects) |         
 `Avg Annotation Time (sec)` | The average time (in seconds) taken by the annotator to complete a single annotation |  
-<img width="1176" alt="image" src="https://user-images.githubusercontent.com/1707796/195051725-e8c43a63-c925-4204-b7b9-4ca9f7f47085.png">
+<img width="1027" alt="image" src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/Annotator%20Report%20with%20Word%20Count.png">
+<img width="1027" alt="image" src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/Annotator%20Report%20with%20Audio%20Duration.png">
 
 
 ### `Reviewer Report`
@@ -43,7 +44,7 @@ Field                   | Field Definition                       |
 `Skipped`               | Number of skipped tasks |
 `To Be Revised`         | Number of tasks the reviewer has placed under 'To Be Revised' |
 
-<img width="1027" alt="image" src="https://user-images.githubusercontent.com/1707796/195051583-386ee6f4-b3c7-4242-9bc6-2526299df128.png">
+<img width="1027" alt="image" src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/Reviewer%20Report.png">
 
 
 ***
