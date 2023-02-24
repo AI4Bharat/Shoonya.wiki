@@ -16,12 +16,15 @@ Field                   | Field Definition                       |
 `Email`                 | Email of the annotator |  
 `Assigned`              | Number of tasks assigned to the annotator |  
 `Accepted`              | Number of annotator's tasks under 'Accepted' status |  
-`Accepted With Changes` | Number of annotator's tasks under 'Accepted With Changes' status |  
+`Accepted With Major Changes` | Number of annotator's tasks under 'Accepted With Major Changes' status |  
+`Accepted With Minor Changes` | Number of annotator's tasks under 'Accepted With Minor Changes' status |  
 `Labeled`               | Number of annotator's tasks under 'Labeled' status |  
 `To Be Revised`         | Number of annotator's tasks under 'To Be Revised' status |  
 `Unlabeled`             | Number of annotator's tasks under 'Unlabeled' status |  
 `Skipped`               | Number of annotator's tasks under 'Skipped' status |  
 `Draft`                 | Number of annotator's tasks under 'Draft' status |  
+`Word Count`            | Number of words translated by the annotator (Only for Translation Projects) |
+`Total Audio Duration` | Duration of the audio files of all labeled tasks (Only for Audio Projects) |         
 `Avg Annotation Time (sec)` | The average time (in seconds) taken by the annotator to complete a single annotation |  
 <img width="1176" alt="image" src="https://user-images.githubusercontent.com/1707796/195051725-e8c43a63-c925-4204-b7b9-4ca9f7f47085.png">
 
@@ -30,10 +33,14 @@ Field                   | Field Definition                       |
 Field                   | Field Definition                       |
 :---------------------- | :------------------------------------- |
 `Reviewer Name`         | Username of the reviewer |
+`Email`                 | Email of the reviewer |  
 `Assigned`              | Number of tasks assigned to the reviewer |
 `Accepted`              | Number of tasks accepted by the reviewer |
-`Accepted With Changes` | Number of tasks which has been accepted by the reviewer after making changes to the annotator's annotation |
-`Labeled`               | Number of unreviewed tasks |
+`Accepted With Minor Changes` | Number of tasks which has been accepted by the reviewer after making minor changes to the annotator's annotation |
+`Accepted With Major Changes` | Number of tasks which has been accepted by the reviewer after making major changes to the annotator's annotation |
+`Unreviewed`               | Number of unreviewed tasks |
+`Draft`               | Number of tasks under draft status |
+`Skipped`               | Number of skipped tasks |
 `To Be Revised`         | Number of tasks the reviewer has placed under 'To Be Revised' |
 
 <img width="1027" alt="image" src="https://user-images.githubusercontent.com/1707796/195051583-386ee6f4-b3c7-4242-9bc6-2526299df128.png">
