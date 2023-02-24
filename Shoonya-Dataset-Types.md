@@ -67,4 +67,37 @@ Speech Conversation dataset is used for transcribing audio data having either si
 
 15. Transcribed JSON (JSON) - The transcription done by the annotator. 
 
+## `Sentence Text`
+Sentence Text dataset is used for identifying the quality of the sentence text data, whether a given sentence is clean or not. The list of fields and the data type and description of the fields are as follows: 
+ 
+1. Language (String) - Language of the sentence
+
+2. Text (String) - The sentence to be verified 
+
+3. Context (String) - Context from where the sentence is taken 
+
+4. Corrected Text (String) - The sentence after correcting the mistakes, if any 
+
+5. Domain (String) - The domain to which this sentence belongs to
+
+6. Quality Status (String) - The quality of the given sentence. It can have one of the following values: Unchecked, Clea, Profane, Difficult Vocabulary, Ambiguous Sentence, Context Incomplete, Corrupt 
+
+## `Translation Pair`
+Translation Pair dataset is used for translating a sentence from one language to another. The list of fields and the data type and description of the fields are as follows: 
+ 
+1. Input Language (String) - Language of the source sentence
+
+2. Output Language (String) - Language into which the source sentence has to be translated into 
+
+3. Input Text (String) - The sentence to be translated. 
+
+4. Output Text (String) - The translation of the given sentence
+
+5. Context (String) - Context from where the source sentence is taken 
+
+4. Machine Translation (String) - Machine-generated translation of the source sentence  
+
+5. Labse Score (Decimal) - The Labse Score of the translation 
+
+6. Rating (String) - The rating of the translation. 
 
