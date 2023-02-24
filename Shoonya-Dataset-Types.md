@@ -35,3 +35,36 @@ When a single sentence in a particular language is to be translated into another
 [{"sentences": ["మనం చిత్తోర్గఢ్ కోటను సందర్శించాలని యోచిస్తున్నామా?", "దీని లోపల చాలా రాజభవనాలు, దేవాలయాలు ఉన్నాయని నేను విన్నాను."], "speaker_id": 0}, {"sentences": ["అవును, అది చేస్తుంది.", "ఇక్కడ కొన్ని అందమైన సరస్సులు కూడా ఉన్నాయి."], "speaker_id": 1}, {"sentences": ["ఇది కూడా యునెస్కో ప్రపంచ వారసత్వ సంపద అని నేను నమ్ముతున్నాను."], "speaker_id": 0}]
 
 Sample Conversation Dataset in CSV format can be found [here]( https://github.com/AI4Bharat/Shoonya/blob/master/docs/data-format/Shoonya%20Conversation%20Dataset.csv ).
+
+## `Speech Conversations`
+Speech Conversation dataset is used for transcribing audio data having either single speaker speech or multi-speaker conversation. The list of fields and the data type and description of the fields are as follows: 
+ 
+1. Parent Data (A reference to database object referenced by integer ID field) - The parent data item id of this record. 
+
+2. Instance id (integer) - The dataset instance id to which this particular record belongs to. 
+
+3. Metadata_json (JSON) - The metadata of this audio file conversation data  
+
+4. Domain (String) - The domain to which this audio file belongs to
+
+5. Scenario (String) - The domain to which this audio belongs to
+
+6. Speaker Count (Integer) - The number of speakers who are part of this audio data
+
+7. Speaker Details (JSON) - Details of the speakers like speaker_id, name and gender
+
+8. Language (String) - This will be the language of the audio.
+
+9. Audio URL (String) - The location of the audio file to be transcribed. 
+ 
+10. Audio Duration (Float) - The duration of the audio file. 
+
+11. Reference Raw Transcript (String) - The raw transcript of the speech in the audio file 
+
+13. Prediction JSON (JSON) - The prediction transcription for the audio file 
+
+14. Machine Transcribed JSON (JSON) - The machine-generated transcription for the audio file 
+
+15. Transcribed JSON (JSON) - The transcription done by the annotator. 
+
+
