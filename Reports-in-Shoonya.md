@@ -24,7 +24,7 @@ Field                   | Field Definition                       |
 `Skipped`               | Number of annotator's tasks under 'Skipped' status |  
 `Draft`                 | Number of annotator's tasks under 'Draft' status |  
 `Word Count`            | Number of words translated by the annotator (Only for Translation Projects) |
-`Total Audio Duration` | Duration of the audio files of all labeled tasks (Only for Audio Projects) |         
+`Total Audio Duration` | Total Duration of the audio files of all labeled tasks (Only for Audio Projects) |         
 `Avg Annotation Time (sec)` | The average time (in seconds) taken by the annotator to complete a single annotation |  
 <img width="1176" alt="image" src="https://user-images.githubusercontent.com/1707796/195051725-e8c43a63-c925-4204-b7b9-4ca9f7f47085.png">
 
