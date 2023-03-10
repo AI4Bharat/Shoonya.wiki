@@ -73,7 +73,7 @@ View [`this video`](https://www.youtube.com/watch?v=kkZmURGobeU) to understand i
 This project type is used for segmenting the audio based on the speakers for a given audio file. The audio file can be in any language. Each audio file will be a single task. The annotator has to select a speaker tag and then select the regions in the audio file where that speaker has spoken. A single audio file can have multiple regions. 
 <br>
 <br>
-View [`this video`](https://www.youtube.com/watch?v=5TyNQvREoHU) to understand in detail.
+View [`this video`](https://www.youtube.com/watch?v=dWC3hXIAkGY) to understand in detail.
 
 <p align="center">
   <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/Audio%20Segmentation%20Project.png"  width="800" height="500">
@@ -84,7 +84,7 @@ View [`this video`](https://www.youtube.com/watch?v=5TyNQvREoHU) to understand i
 This project type is used for entering transcript for a given audio file. The audio file can be in any language. Each audio file will be a single task. The annotator will be shown the audio with different regions selected along with tagging of the speakers of each region. The annotator has to listen to the audio of each region then enter the transcript for it. A single audio file can have multiple regions. 
 <br>
 <br>
-View [`this video`](https://www.youtube.com/watch?v=LW4GJvdgomo) to understand in detail.
+View [`this video`](https://www.youtube.com/watch?v=Moaspp3-0kA) to understand in detail.
 
 <p align="center">
   <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/Audio%20Transcription%20Editing%20Project.png"  width="800" height="500">
