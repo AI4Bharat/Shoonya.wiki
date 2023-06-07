@@ -1,5 +1,5 @@
 ### Shoonya Entity-Relationship Diagram
-![](docs/shoonya-backend/images/Model%20databases_Updated.png)
+![](https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya-backend/images/Model%20databases_Updated.png)
 ### Shoonya Context 
 ![](https://github.com/AI4Bharat/Shoonya/blob/master/docs/shoonya-backend/images/Shoonya-l1.jpeg)
 ### Shoonya Containers 
