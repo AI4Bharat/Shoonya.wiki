@@ -26,16 +26,23 @@ Project management starts with creating a project by sampling a set of data from
 Upon creating a project, the project will be in ‘Draft’ status. Once language experts/annotators are assigned to it, a project is published and it will then be in ‘Published’ status. The language experts can work on the annotation tasks only after a project is published. A project moves to ‘Archived’ status if it is explicitly archived by the workspace manager or the organization owner or the admin. 
 Once the annotation tasks of a project are completed, the annotation outputs of the task can be exported to the output dataset. 
 At the backend, the project management module supports the above-mentioned flow along with allowing the basic CRUD operations to be performed on its Django model. It also has analytics feature which can generate reports for the performance of its users for any selected date range.   
+
 ### Shoonya Task Management 
-A project has a set of annotation tasks belonging to it. The task and annotation models work together to store the data to be annotated, the annotation result, along with whom it is annotated by, reviewed by, metadata, and the task status. 
+
+A project has a set of annotation tasks belonging to it. The task and annotation models work together to store the data to be annotated, the annotation result, along with whom it is annotated by, reviewed by, superchecked by, metadata, and the task status. 
+
+Each annotation has its own annotation status and the task status changes based on the change in annotation status of its associated annotations. An annotation can be of 3 types (annotation_type field indicates this): annotator's annotation, reviewer's annotation and superchecker's annotation (indicated by values 1, 2 and 3 respectively) 
+
+Each annotation has the date and time when it was created, when it was annotated for the very first time and when it was updated most recently. These fields remain the same irrespective of the annotation type. The annotation creation time indicates the date and time when a task was pulled by the user. The annotated at time shows the very first time a task was marked as 'labeled' by the annotator, marked as 'accepted (with major/minor changes)' or 'to be revised' by the reviewer or marked as 'validated (with changes)' or 'rejected' by the superchecker. 
+
 
 **Task Status**
 
 The task status is initially ‘Incomplete’. Upon submission of annotation by the annotator, it changes to ‘Annotated’. If the project has task reviews enabled and once the task is reviewed and accepted by a reviewer, it moves to 'Reviewed' status. If the reviewer skips a task or does not accept the annotation of a task, it will continue to remain in 'Annotated' status. If the project has superchecking enabled and once the task is superchecked and accepted by a reviewer, it moves to 'Superchecked' status. If the super checker skips a task or does not accept the annotation of a task, it will continue to remain in 'Reviewed' status. Once the final correct annotation of a task is exported to the dataset, the task status gets changed to 'Exported'.  
 
-For review-disabled projects, the annotations of all tasks under 'Annotated' status will be exported to dataset. For all review-enabled projects, the annotations of all tasks under 'Reviewed' status will be exported to dataset. For all superchecking-enabled projects, the annotations of all tasks under 'Superchecked' status will be exported to dataset.
+For review-disabled projects, the annotations of all tasks under 'Annotated' status will be exported to dataset. For all review-enabled projects, the annotations of all tasks under 'Reviewed' status will be exported to dataset. 
 
-Each annotation has its own annotation status and the task status changed based on the change in annotation status of its associated annotations. 
+For all superchecking-enabled projects, the annotations of all tasks under 'Superchecked' status will be exported to dataset.
 
 **Annotation Status for Annotator Workflow**
 
@@ -49,34 +56,22 @@ When a reviewer pulls a new batch of tasks for reviewing, an empty annotation is
 
 The reviewer can accept the annotator's annotation as it is, in which case, he can mark the task as 'Accepted'. In this case, the review annotation status will be marked as 'Accepted'. The reviewer can make changes to the annotator's annotation and then accept it, in which case, he can mark the task as either 'Accepted with Minor Changes' or 'Accepted with Major Changes', depending upon the level of changes made. The task status of only all tasks which are marked under any of the accepted changes review annotation status will get changed to 'Reviewed'.
 
-A reviewer can also skip a task, in which case, it will be given a review annotation status as 'Skipped'. When a reviewer marks a task as 'Draft' so as to continue editing it later, that task gets a review annotation status as 'Draft'. The reviewer can add some 'Review Notes' to the task either for communicating with the annotator or for his own reference.  
-
-A reviewer can also mark a task as 'To Be Revised', in which case it will be sent to the annotator again for revision. In this case, both the annotator's annotation status as well as review annotation status will be marked as 'To be Revised'. The task status will also move from 'Annotated' to 'Incomplete'. 
-
-The annotator annotates the 'To Be Revised' task again or can communicate with the reviewer through the 'Annotation Notes' feature. After the annotator annotates the 'To Be Revised' task, it goes back to 'Labeled' for the annotator and 'Unreviewed' for the Reviewer. The task status changes to 'Annotated'.   
-
-**Review Annotation Status for Reviewer Workflow**
-
-When a reviewer pulls a new batch of tasks for reviewing, an empty annotation is created for the pulled tasks with review annotation status as 'Unreviewed'. 
-
-The reviewer can accept the annotator's annotation as it is, in which case, he can mark the task as 'Accepted'. In this case, the review annotation status will be marked as 'Accepted'. The reviewer can make changes to the annotator's annotation and then accept it, in which case, he can mark the task as either 'Accepted with Minor Changes' or 'Accepted with Major Changes', depending upon the level of changes made. The task status of only all tasks which are marked under any of the accepted changes review annotation status will get changed to 'Reviewed'.
-
-A reviewer can also skip a task, in which case, it will be given a review annotation status as 'Skipped'. When a reviewer marks a task as 'Draft' so as to continue editing it later, that task gets a review annotation status as 'Draft'. The task will continue to remain under 'Annotated' when it is makred as draft or skipped by the reviewer. 
+A reviewer can also skip a task, in which case, it will be given a review annotation status as 'Skipped'. When a reviewer marks a task as 'Draft' so as to continue editing it later, that task gets a review annotation status as 'Draft'. The task will continue to remain under 'Annotated' when it is marked as draft or skipped by the reviewer. 
 
 The reviewer can add some 'Review Notes' to the task either for communicating with the annotator or for his own reference.  
 
 A reviewer can also mark a task as 'To Be Revised', in which case it will be sent to the annotator again for revision. In this case, both the annotator's annotation status as well as review annotation status will be marked as 'To be Revised' and the task status will change from 'Annotated' to 'Incomplete'. The annotator annotates the 'To Be Revised' task again or can communicate with the reviewer through the 'Annotation Notes' feature. After the annotator annotates the 'To Be Revised' task, it goes back to 'Labeled' for the annotator and 'Unreviewed' for the Reviewer and the task status changes to 'Annotated'.   
 
-**Review Annotation Status for Reviewer Workflow**
+**Supercheck Annotation Status for Superchecker Workflow**
 
-When a reviewer pulls a new batch of tasks for reviewing, an empty annotation is created for the pulled tasks with review annotation status as 'Unreviewed'. 
+When a super checker pulls a new batch of tasks for superchecking, an empty annotation is created for the pulled tasks with supercheck annotation status as 'Unvalidated'. 
 
-The reviewer can accept the annotator's annotation as it is, in which case, he can mark the task as 'Accepted'. In this case, the review annotation status will be marked as 'Accepted'. The reviewer can make changes to the annotator's annotation and then accept it, in which case, he can mark the task as either 'Accepted with Minor Changes' or 'Accepted with Major Changes', depending upon the level of changes made. The task status of only all tasks which are marked under any of the accepted changes review annotation status will get changed to 'Reviewed'.
+The superchecker can validate the reviewer's annotation and accept it as it is, in which case, he can mark the task as 'Validated'. In this case, the supercheck annotation status will be marked as 'Validated'. The superchecker can make changes to the reviewer's annotation and then accept it, in which case, he can mark the task as 'Validated with Changes. The task status of only those tasks which are marked under 'Validated' or 'validated with Changes' supercheck annotation status will get changed to 'Superchecked'.
 
-A reviewer can also skip a task, in which case, it will be given a review annotation status as 'Skipped'. When a reviewer marks a task as 'Draft' so as to continue editing it later, that task gets a review annotation status as 'Draft'. The task will continue to remain under 'Annotated' when it is makred as draft or skipped by the reviewer. 
+A superchecker can also skip a task, in which case, it will be given a supercheck annotation status as 'Skipped'. When a superchecker marks a task as 'Draft' so as to continue editing it later, that task gets a supercheck annotation status as 'Draft'. The task will continue to remain under 'Reviewed' when it is marked as draft or skipped by the superchecker. 
 
-The reviewer can add some 'Review Notes' to the task either for communicating with the annotator or for his own reference.  
+The superchecker can add some 'Supercheck Notes' to the task either for communicating with the reviewer or for his own reference.  
 
-A reviewer can also mark a task as 'To Be Revised', in which case it will be sent to the annotator again for revision. In this case, both the annotator's annotation status as well as review annotation status will be marked as 'To be Revised' and the task status will change from 'Annotated' to 'Incomplete'. The annotator annotates the 'To Be Revised' task again or can communicate with the reviewer through the 'Annotation Notes' feature. After the annotator annotates the 'To Be Revised' task, it goes back to 'Labeled' for the annotator and 'Unreviewed' for the Reviewer and the task status changes to 'Annotated'. 
+A superchecker can also mark a task as 'Rejected', in which case it will be sent to the reviewer again for revision. In this case, both the supercheck annotation status as well as review annotation status will be marked as 'Rejected' and the task status will change from 'Reviewed' to 'Annotated'. The reviewer annotates the 'Rejected' task again or can communicate with the superchecker through the 'Review Notes' feature. After the reviewer annotates the 'Rejected' task, it goes back to 'Accepted (with major or minor changes)' for the reviewer and 'Unvalidated' for the superchecker and the task status changes to 'Reviewed'. 
 
 At the backend, the task management module supports the above-mentioned flow through basic CRUD operations to be performed on its Django model.
