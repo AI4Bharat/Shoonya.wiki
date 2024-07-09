@@ -22,7 +22,7 @@ An admin can access:
 
 Everything that an organization owner, workspace manager, reviewer and annotator can access.   
 
-Currently, there are no admin-specific pages that have been implemented in the frontend. Example: Page to edit all user details of a user including his password, similar to the admin panel view of the users, page to list celery results log. 
+Admin has access to view celery results and other database logs. 
 
 ***
 
