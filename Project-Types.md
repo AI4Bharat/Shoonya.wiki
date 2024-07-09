@@ -61,6 +61,10 @@ View [`this video`](https://www.youtube.com/watch?v=grRn2MsMC-o) to understand i
 ## `Conversation Verification`
 This project type provides a common template for annotators to verify an entire text conversation in a single task. Each conversation can have multiple speakers, with each speaker having multiple messages. The annotator has to mark whether a conversation is clean or corrupt. 
 <br>
+<p align="center">
+ <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/Shoonya%20Conversation%20Verification.png"  width="800" height="500">
+
+<br>
 
 ## `Single Speaker Audio Transcription Editing`
 This project type is used for entering transcript for a given audio file. The audio file can be in any language. Each audio file will be a single task. The annotator has to select the regions in the audio file which has speech and then enter the transcripts for those particular regions. A single audio file can have multiple regions. 
