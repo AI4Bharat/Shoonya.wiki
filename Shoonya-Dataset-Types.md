@@ -78,7 +78,7 @@ Sentence Text dataset is used for identifying the quality of the sentence text d
 
 4. Corrected Text (String) - The sentence after correcting the mistakes, if any 
 
-5. Domain (String) - The domain to which this sentence belongs to
+5. Domain (String) - The domain to which this sentence belongs to. These are all the valid domain choices:  "None", "Business", "Culture",  "General", "News",  "Education", "Legal", "Government-Press-Release", "Healthcare", "Agriculture", "Automobile", "Tourism", "Financial", "Movies",  "Subtitles", "Sports", "Technology", "Lifestyle", "Entertainment", "Parliamentary", "Art-and-Culture", "Economy", "History", "Philosophy", "Religion", "National-Security-and-Defence", "Literature", "Geography"
 
 6. Quality Status (String) - The quality of the given sentence. It can have one of the following values: Unchecked, Clea, Profane, Difficult Vocabulary, Ambiguous Sentence, Context Incomplete, Corrupt 
 
