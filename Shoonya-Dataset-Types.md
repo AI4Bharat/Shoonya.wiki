@@ -2,102 +2,194 @@
 Shoonya currently supports the following dataset types: 
 Block Texts, Conversations, OCR Documents, Sentence Texts, Speech Conversations and Translation Pairs 
 
-## `Conversations`
-Conversation dataset is used for translating text conversation data between two or more people from one language to another. The list of fields and the data type and description of the fields are as follows: 
- 
-1. Parent Data (A reference to database object referenced by integer ID field) - The parent data item id of this record. 
-When a single sentence in a particular language is to be translated into another language, the source data item id is used as a 'Parent Data' and a separate child conversation data item is created for each language for which the source data item is to be translated into. 
+## `SentenceText`
 
-2. Instance id (integer) - The dataset instance id to which this particular record belongs to. 
+The SentenceText dataset stores monolingual sentences along with relevant metadata.
 
-3. Metadata_json (JSON) - The metadata of this conversation data 
+### Fields:
 
-4. Domain (String) - The domain to which this conversation belongs to
+- **Language (String)** - The language of the sentence.
+- **Text (String)** - The sentence text.
+- **Context (String)** - The context in which the sentence is used (optional).
+- **Corrected Text (String)** - The corrected version of the sentence text (optional).
+- **Domain (String)** - The domain to which the sentence belongs. Choices include:
+  - None
+  - Business
+  - Culture
+  - General
+  - News
+  - Education
+  - Legal
+  - Government-Press-Release
+  - Healthcare
+  - Agriculture
+  - Automobile
+  - Tourism
+  - Financial
+  - Movies
+  - Subtitles
+  - Sports
+  - Technology
+  - Lifestyle
+  - Entertainment
+  - Parliamentary
+  - Art-and-Culture
+  - Economy
+  - History
+  - Philosophy
+  - Religion
+  - National-Security-and-Defence
+  - Literature
+  - Geography
+- **Quality Status (String)** - The quality status of the sentence, indicating whether it has been checked or remains unchecked. Choices include:
+  - Unchecked
+  - Clean
+  - Profane
+  - Difficult vocabulary
+  - Ambiguous sentence
+  - Context incomplete
+  - Corrupt
 
-5. Topic (String) - The topic on which this conversation is based on 
+## `TranslationPair`
 
-6. Prompt (String) - The prompt to which this conversation belongs to 
+The TranslationPair dataset stores pairs of text translations between different languages.
 
-7. Speaker Count (Integer) - The number of speakers who are part of this conversation 
+### Fields:
 
-8. Speaker Details (JSON) - Details of the speakers like speaker_id, name and gender
+- **Input Language (String)** - The language of the input text.
+- **Output Language (String)** - The language of the output text.
+- **Input Text (String)** - The text to be translated.
+- **Output Text (String)** - The translated text (optional).
+- **Machine Translation (String)** - The machine-translated version of the input text (optional).
+- **Context (String)** - The context in which the input text is used (optional).
+- **LaBSE Score (Decimal)** - The LaBSE score of the translation, indicating the quality (optional).
+- **Rating (Integer)** - The rating of the translation (optional).
+- **Domain (String)** - The domain to which the sentence belongs. Choices include:
+  - None
+  - Business
+  - Culture
+  - General
+  - News
+  - Education
+  - Legal
+  - Government-Press-Release
+  - Healthcare
+  - Agriculture
+  - Automobile
+  - Tourism
+  - Financial
+  - Movies
+  - Subtitles
+  - Sports
+  - Technology
+  - Lifestyle
+  - Entertainment
+  - Parliamentary
+  - Art-and-Culture
+  - Economy
+  - History
+  - Philosophy
+  - Religion
+  - National-Security-and-Defence
+  - Literature
+  - Geography
 
-   Sample Speaker Details JSON:<br>
-   [{"name": "Kaushik", "gender": "M", "speaker_id": 0}, {"name": "Raman", "gender": "M", "speaker_id": 1}]
+## `OCRDocument`
 
-9. Language (String) - This will be the language of this conversation if this is the source conversation. Otherwise, this will be the language into which the conversation will be translated into. 
-10. Conversation_details (JSON) - Source Conversation in JSON format. For child conversation data item, this will be initially 'null' since the source data item will be referenced in the 'Parent Data' field. This field will later be populated with the actual translated conversation done by the language expert on the Shoonya project annotation page.  
-    Sample Conversation Details JSON: <br>
-[{"sentences": ["Are we planning to visit Chittorgarh Fort?", "I have heard that it has lots of palaces and temples inside it."], "speaker_id": 0}, {"sentences": ["Yes, it does.", "It also has some beautiful lakes"], "speaker_id": 1}, {"sentences": ["I believe this is also a UNESCO World Heritage Site"], "speaker_id": 0}]
+The OCRDocument dataset stores information related to OCR files and their annotations.
 
-11. Machine_translated_conversation (JSON) - Machine translation of the source conversation<br>
-    Sample Machine Translated Conversation: <br>
-[{"sentences": ["మనం చిత్తోర్గఢ్ కోటను సందర్శించాలని యోచిస్తున్నామా?", "దీని లోపల చాలా రాజభవనాలు, దేవాలయాలు ఉన్నాయని నేను విన్నాను."], "speaker_id": 0}, {"sentences": ["అవును, అది చేస్తుంది.", "ఇక్కడ కొన్ని అందమైన సరస్సులు కూడా ఉన్నాయి."], "speaker_id": 1}, {"sentences": ["ఇది కూడా యునెస్కో ప్రపంచ వారసత్వ సంపద అని నేను నమ్ముతున్నాను."], "speaker_id": 0}]
+### Fields:
 
-Sample Conversation Dataset in CSV format can be found [here]( https://github.com/AI4Bharat/Shoonya/blob/master/docs/data-format/Shoonya%20Conversation%20Dataset.csv ).
+- **File Type (String)** - The type of OCR file. Choices include:
+  - PDF
+  - JPG
+  - JPEG
+  - PNG
+- **File URL (String)** - The URL of the OCR file (optional).
+- **Image URL (String)** - The URL of the image associated with the OCR document.
+- **Page Number (Integer)** - The page number in the OCR document.
+- **Language (String)** - The language of the OCR document.
+- **OCR Type (String)** - The type of OCR performed. Choices include:
+  - ST (ScenicText)
+  - DT (DenseText)
+  - PR (Printed)
+  - HN (Handwritten)
+- **OCR Domain (String)** - The domain of the OCR content. Choices include:
+  - BO (Books)
+  - FO (Forms)
+  - OT (Others)
+  - TB (Textbooks)
+  - NV (Novels)
+  - NP (Newspapers)
+  - MG (Magazines)
+  - RP (Research_Papers)
+  - FM (Form)
+  - BR (Brochure_Posters_Leaflets)
+  - AR (Acts_Rules)
+  - PB (Publication)
+  - NT (Notice)
+  - SY (Syllabus)
+  - QP (Question_Papers)
+  - MN (Manual)
+- **OCR Transcribed JSON (JSON)** - The transcribed content of the OCR document (optional).
+- **OCR Prediction JSON (JSON)** - The predicted OCR content (optional).
+- **Image Details JSON (JSON)** - Details of the image used in the OCR process (optional).
+- **BBoxes Relation JSON (JSON)** - The relationship between bounding boxes in the OCR document (optional).
+- **BBoxes Relation Prediction JSON (JSON)** - The predicted relationships between bounding boxes (optional).
+- **Annotated Document Details JSON (JSON)** - Details of the annotated OCR document (optional).
 
-## `Speech Conversations`
-Speech Conversation dataset is used for transcribing audio data having either single speaker speech or multi-speaker conversation. The list of fields and the data type and description of the fields are as follows: 
- 
-1. Parent Data (A reference to database object referenced by integer ID field) - The parent data item id of this record. 
+## `BlockText`
 
-2. Instance id (integer) - The dataset instance id to which this particular record belongs to. 
+The BlockText dataset stores monolingual blocks of text that contain multiple sentences.
 
-3. Metadata_json (JSON) - The metadata of this audio file conversation data  
+### Fields:
 
-4. Domain (String) - The domain to which this audio file belongs to
+- **Language (String)** - The language of the block of text.
+- **Text (String)** - The block of text containing multiple sentences.
+- **Splitted Text Prediction (JSON)** - The predicted splitting of the block text into individual sentences (optional).
+- **Splitted Text (String)** - The actual sentences split from the block of text (optional).
+- **Domain (String)** - The domain to which the block text belongs.
 
-5. Scenario (String) - The domain to which this audio belongs to
+## `Conversation`
 
-6. Speaker Count (Integer) - The number of speakers who are part of this audio data
+The Conversation dataset stores conversation data, including details about speakers and the content of the conversation.
 
-7. Speaker Details (JSON) - Details of the speakers like speaker_id, name and gender
+### Fields:
 
-8. Language (String) - This will be the language of the audio.
+- **Domain (String)** - The domain to which the conversation belongs.
+- **Topic (String)** - The topic of the conversation (optional).
+- **Scenario (String)** - The scenario in which the conversation takes place (optional).
+- **Prompt (String)** - The prompt that initiated the conversation (optional).
+- **Speaker Count (Integer)** - The number of speakers involved in the conversation.
+- **Speakers Details (JSON)** - Detailed information about the speakers (optional).
+- **Language (String)** - The language of the conversation.
+- **Conversation Details (JSON)** - The content of the conversation in JSON format (optional).
+- **Machine Translated Conversation (JSON)** - The machine-translated version of the conversation (optional).
+- **Unverified Conversation (JSON)** - The unverified version of the conversation data (optional).
+- **Conversation Quality Status (String)** - The quality status of the conversation, indicating whether it has been checked or remains unchecked. Choices include:
+  - Unchecked
+  - Clean
+  - Profane
+  - Difficult vocabulary
+  - Ambiguous sentence
+  - Context incomplete
+  - Corrupt
 
-9. Audio URL (String) - The location of the audio file to be transcribed. 
- 
-10. Audio Duration (Float) - The duration of the audio file. 
+## `SpeechConversation`
 
-11. Reference Raw Transcript (String) - The raw transcript of the speech in the audio file 
+The SpeechConversation dataset stores conversation data derived from speech, including speaker information and transcription details.
 
-13. Prediction JSON (JSON) - The prediction transcription for the audio file 
+### Fields:
 
-14. Machine Transcribed JSON (JSON) - The machine-generated transcription for the audio file 
-
-15. Transcribed JSON (JSON) - The transcription done by the annotator. 
-
-## `Sentence Text`
-Sentence Text dataset is used for identifying the quality of the sentence text data, whether a given sentence is clean or not. The list of fields and the data type and description of the fields are as follows: 
- 
-1. Language (String) - Language of the sentence
-
-2. Text (String) - The sentence to be verified 
-
-3. Context (String) - Context from where the sentence is taken 
-
-4. Corrected Text (String) - The sentence after correcting the mistakes, if any 
-
-5. Domain (String) - The domain to which this sentence belongs to. These are all the valid domain choices:  "None", "Business", "Culture",  "General", "News",  "Education", "Legal", "Government-Press-Release", "Healthcare", "Agriculture", "Automobile", "Tourism", "Financial", "Movies",  "Subtitles", "Sports", "Technology", "Lifestyle", "Entertainment", "Parliamentary", "Art-and-Culture", "Economy", "History", "Philosophy", "Religion", "National-Security-and-Defence", "Literature", "Geography"
-
-6. Quality Status (String) - The quality of the given sentence. It can have one of the following values: Unchecked, Clea, Profane, Difficult Vocabulary, Ambiguous Sentence, Context Incomplete, Corrupt 
-
-## `Translation Pair`
-Translation Pair dataset is used for translating a sentence from one language to another. The list of fields and the data type and description of the fields are as follows: 
- 
-1. Input Language (String) - Language of the source sentence
-
-2. Output Language (String) - Language into which the source sentence has to be translated into 
-
-3. Input Text (String) - The sentence to be translated. 
-
-4. Output Text (String) - The translation of the given sentence
-
-5. Context (String) - Context from where the source sentence is taken 
-
-4. Machine Translation (String) - Machine-generated translation of the source sentence  
-
-5. Labse Score (Decimal) - The Labse Score of the translation 
-
-6. Rating (String) - The rating of the translation. 
-
+- **Domain (String)** - The domain of the speech conversation.
+- **Scenario (String)** - The scenario in which the speech conversation takes place (optional).
+- **Speaker Count (Integer)** - The number of speakers involved in the speech conversation.
+- **Speakers Details (JSON)** - Detailed information about the speakers.
+- **Language (String)** - The language of the speech conversation.
+- **Transcribed JSON (JSON)** - The transcribed conversation data (optional).
+- **Machine Transcribed JSON (JSON)** - The machine-transcribed version of the conversation data (optional).
+- **Audio URL (String)** - The URL of the audio file associated with the conversation.
+- **Audio Duration (Float)** - The length of the audio file in seconds.
+- **Reference Raw Transcript (String)** - The plain text transcription used by the speaker (optional).
+- **Prediction JSON (JSON)** - The predicted transcription for the implemented models (optional).
+- **Final Transcribed JSON (JSON)** - The final version of the transcribed conversation data (optional).
