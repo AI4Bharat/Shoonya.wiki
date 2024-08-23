@@ -4,9 +4,7 @@ Block Texts, Conversations, OCR Documents, Sentence Texts, Speech Conversations 
 
 ## `SentenceText`
 
-The SentenceText dataset stores monolingual sentences along with relevant metadata.
-
-### Fields:
+The SentenceText dataset stores monolingual sentences along with relevant metadata. The list of fields and the data type and description of the fields are as follows:
 
 - **Language (String)** - The language of the sentence.
 - **Text (String)** - The sentence text.
@@ -52,9 +50,7 @@ The SentenceText dataset stores monolingual sentences along with relevant metada
 
 ## `TranslationPair`
 
-The TranslationPair dataset stores pairs of text translations between different languages.
-
-### Fields:
+The TranslationPair dataset stores pairs of text translations between different languages. The list of fields and the data type and description of the fields are as follows:
 
 - **Input Language (String)** - The language of the input text.
 - **Output Language (String)** - The language of the output text.
@@ -96,9 +92,7 @@ The TranslationPair dataset stores pairs of text translations between different 
 
 ## `OCRDocument`
 
-The OCRDocument dataset stores information related to OCR files and their annotations.
-
-### Fields:
+The OCRDocument dataset stores information related to OCR files and their annotations. The list of fields and the data type and description of the fields are as follows:
 
 - **File Type (String)** - The type of OCR file. Choices include:
   - PDF
@@ -140,9 +134,7 @@ The OCRDocument dataset stores information related to OCR files and their annota
 
 ## `BlockText`
 
-The BlockText dataset stores monolingual blocks of text that contain multiple sentences.
-
-### Fields:
+The BlockText dataset stores monolingual blocks of text that contain multiple sentences. The list of fields and the data type and description of the fields are as follows:
 
 - **Language (String)** - The language of the block of text.
 - **Text (String)** - The block of text containing multiple sentences.
@@ -152,9 +144,7 @@ The BlockText dataset stores monolingual blocks of text that contain multiple se
 
 ## `Conversation`
 
-The Conversation dataset stores conversation data, including details about speakers and the content of the conversation.
-
-### Fields:
+The Conversation dataset stores conversation data, including details about speakers and the content of the conversation. The list of fields and the data type and description of the fields are as follows:
 
 - **Domain (String)** - The domain to which the conversation belongs.
 - **Topic (String)** - The topic of the conversation (optional).
@@ -177,9 +167,7 @@ The Conversation dataset stores conversation data, including details about speak
 
 ## `SpeechConversation`
 
-The SpeechConversation dataset stores conversation data derived from speech, including speaker information and transcription details.
-
-### Fields:
+The SpeechConversation dataset stores conversation data derived from speech, including speaker information and transcription details. The list of fields and the data type and description of the fields are as follows:
 
 - **Domain (String)** - The domain of the speech conversation.
 - **Scenario (String)** - The scenario in which the speech conversation takes place (optional).
