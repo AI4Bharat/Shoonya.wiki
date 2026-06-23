@@ -98,3 +98,12 @@ View [`this video`](https://www.youtube.com/watch?v=Moaspp3-0kA) to understand i
   <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/Audio%20Transcription%20Editing%20Project.png"  width="800" height="500">
 
 <br>
+
+## `Acoustic Normalised Transcription Editing`
+This project type is used for entering both verbatim and Semantic (L2) Transcription for a given audio file. The audio file can be in any language. Each audio file will be a single task. The annotator will be shown the audio with different regions selected along with tagging of the speakers of each region. The annotator has to listen to the audio of each region then enter the transcript for it. A single audio file can have multiple regions. 
+<br>
+
+<p align="center">
+  <img src="https://github.com/AI4Bharat/Shoonya/blob/master/docs/Shoonya_ANTE.jpg"  width="800" height="500">
+
+<br>
